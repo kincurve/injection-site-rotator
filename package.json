@@ -1,0 +1,59 @@
+{
+  "name": "injection-site-rotator",
+  "version": "0.1.0",
+  "description": "Pick the next injection site from your own list and log: longest-rested first. TypeScript library and MCP server.",
+  "license": "MIT",
+  "homepage": "https://kincurve.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kincurve/injection-site-rotator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kincurve/injection-site-rotator/issues"
+  },
+  "keywords": [
+    "injection-site",
+    "site-rotation",
+    "self-injection",
+    "rotation",
+    "health-log",
+    "mcp",
+    "mcp-server"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "injection-site-rotator": "dist/mcp.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
