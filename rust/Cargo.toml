@@ -1,0 +1,16 @@
+[package]
+name = "injection-site-rotator"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Rank your own list of injection sites by rest time: never used first, then longest rested. Site rotation only, no dependencies."
+license = "MIT"
+homepage = "https://kincurve.com/"
+repository = "https://github.com/kincurve/injection-site-rotator"
+documentation = "https://docs.rs/injection-site-rotator"
+readme = "README.md"
+keywords = ["injection-site", "site-rotation", "self-injection", "rotation", "health-log"]
+categories = ["algorithms", "date-and-time"]
+include = ["/src", "/README.md", "/LICENSE"]
+
+[dependencies]
