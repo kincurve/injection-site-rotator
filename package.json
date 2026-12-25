@@ -1,5 +1,6 @@
 {
   "name": "injection-site-rotator",
+  "mcpName": "com.kincurve/injection-site-rotator",
   "version": "0.1.0",
   "description": "Pick the next injection site from your own list and log: longest-rested first. TypeScript library and MCP server.",
   "license": "MIT",
