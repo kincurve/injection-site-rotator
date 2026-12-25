@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.kincurve/injection-site-rotator",
+  "title": "Injection Site Rotator",
+  "description": "Ranks your own injection sites by days since last use, longest-rested first. Not medical advice.",
+  "websiteUrl": "https://kincurve.com/",
+  "repository": {
+    "url": "https://github.com/kincurve/injection-site-rotator",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "injection-site-rotator",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
