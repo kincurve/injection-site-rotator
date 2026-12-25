@@ -1,7 +1,7 @@
 {
   "name": "injection-site-rotator",
   "mcpName": "com.kincurve/injection-site-rotator",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Pick the next injection site from your own list and log: longest-rested first. TypeScript library and MCP server.",
   "license": "MIT",
   "homepage": "https://kincurve.com/",
@@ -19,7 +19,8 @@
     "rotation",
     "health-log",
     "mcp",
-    "mcp-server"
+    "mcp-server",
+    "pi-package"
   ],
   "type": "module",
   "exports": {
@@ -31,6 +32,11 @@
   "types": "./dist/index.d.ts",
   "bin": {
     "injection-site-rotator": "dist/mcp.js"
+  },
+  "pi": {
+    "extensions": [
+      "./dist/pi.js"
+    ]
   },
   "files": [
     "dist",

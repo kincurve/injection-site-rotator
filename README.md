@@ -89,6 +89,16 @@ Output:
 }
 ```
 
+## Use with pi
+
+The package is also an extension for the [pi](https://pi.dev) coding agent:
+
+```sh
+pi install npm:injection-site-rotator
+```
+
+pi then has `next_injection_site` as a tool of its own, with no MCP configuration. Give it your sites and your log in a message, and ask which site has rested longest. Input and output are the same as above. It is still only date sorting, not medical advice.
+
 ## License
 
 MIT. Built by the people who make Kincurve (https://kincurve.com/).
